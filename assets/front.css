@@ -1,0 +1,9 @@
+.ksha-widget{margin:1.5em 0}
+.ksha-widget__frame{display:block;width:100%;border:0;background:transparent}
+.ksha-widget--bouton .ksha-widget__frame{max-width:250px}
+.ksha-widget--vignette .ksha-widget__frame,.ksha-widget--compteur .ksha-widget__frame{max-width:350px}
+.ksha-widget__fallback{margin:.5em 0 0;font-size:.9em}
+.ksha-widget__tip{margin:0 0 1em;padding:1em 1.2em;border-left:4px solid #49d38a;background:rgba(73,211,138,.1);border-radius:4px}
+.ksha-widget__tip p{margin:0 0 .4em}
+.ksha-widget__tip p:last-child{margin:0}
+.ksha-widget-error{padding:.8em 1em;border:1px dashed #d63638;color:#8a2424;font-size:.9em}
